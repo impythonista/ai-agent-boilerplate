@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(graphify *)",
+      "Bash(npx ctx7 *)",
+      "mcp__context7__*",
+      "mcp__21st__*"
+    ],
+    "deny": [
+      "Bash(rm -rf /)",
+      "Bash(git push --force *)",
+      "Read(.env)"
+    ]
+  }
+}

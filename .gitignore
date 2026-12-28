@@ -1,0 +1,9 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# AI Knowledge Graph & Local Caches
+graphify-out/
+.DS_Store
+Thumbs.db
